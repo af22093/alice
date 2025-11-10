@@ -1,8 +1,15 @@
 {
-  "buildCommand": "pip install -r requirements.txt",
-  "functions": {
-    "api/app.py": {
-      "runtime": "python@3.9"
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/app.py",
+      "use": "@vercel/python"
     }
-  }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "api/app.py"
+    }
+  ]
 }
