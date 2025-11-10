@@ -1,0 +1,26 @@
+@'
+# secrets
+credentials.json
+.env
+*.key
+*.pem
+
+# data (必要ならサンプルだけ残す)
+*.csv
+!sample_*.csv
+
+# node / python など
+node_modules/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# vercel
+.vercel/
+'@ | Out-File -Encoding utf8 .gitignore
+
+credentials.json
+
